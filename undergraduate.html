@@ -4,79 +4,80 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Undergraduate Research · Heuisub Hyeon</title>
-  <link rel="stylesheet" href="style.css?v=16">
+  <link rel="stylesheet" href="style.css?v=17">
+<script>try{if(localStorage.getItem("lang")==="ko")document.documentElement.classList.add("lang-ko")}catch(e){}</script>
 </head>
 <body>
   <header>
     <nav class="nav">
-      <a class="brand" href="index.html">Heuisub Hyeon</a>
+      <a class="brand" href="index.html" data-ko="현희섭">Heuisub Hyeon</a>
       <ul>
-        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html" data-ko="홈">Home</a></li>
         <li class="has-sub">
-          <a class="active" href="research.html">Research ▾</a>
+          <a class="active" href="research.html" data-ko="연구 ▾">Research ▾</a>
           <ul class="sub">
-            <li><a class="active" href="undergraduate.html">Undergraduate Research</a></li>
+            <li><a class="active" href="undergraduate.html" data-ko="학부 연구">Undergraduate Research</a></li>
           </ul>
         </li>
-        <li><a href="publication.html">Publication</a></li>
-        <li><a href="blog.html">Blog</a></li>
+        <li><a href="publication.html" data-ko="논문">Publication</a></li>
+        <li><a href="blog.html" data-ko="블로그">Blog</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
-    <p class="muted"><a href="research.html">Research</a> › Undergraduate Research</p>
-    <h1>Undergraduate Research</h1>
-    <p class="muted">Undergraduate research at Sejong University (Advisor: Prof. Hyunsoo Woo)</p>
+    <p class="muted" data-ko="<a href='research.html'>연구</a> › 학부 연구"><a href="research.html">Research</a> › Undergraduate Research</p>
+    <h1 data-ko="학부 연구">Undergraduate Research</h1>
+    <p class="muted" data-ko="세종대학교 학부연구생 (지도교수: 우현수 교수님)">Undergraduate research at Sejong University (Advisor: Prof. Hyunsoo Woo)</p>
 
-    <h2>Projects</h2>
+    <h2 data-ko="프로젝트">Projects</h2>
 
     <article class="project">
-      <h3>Cable-Driven 2-DOF Ankle Prosthesis</h3>
+      <h3 data-ko="케이블 기반 2자유도 발목 의족">Cable-Driven 2-DOF Ankle Prosthesis</h3>
       <div class="period">2025.01 – 2026.12</div>
       <div class="gallery">
         <img src="images/ankle-1.png" alt="Cable-driven ankle prosthesis" onerror="this.style.display='none'">
         <img src="images/ankle-2.png" alt="Cable-driven ankle prosthesis" onerror="this.style.display='none'">
       </div>
-      <p>Designed a 2-DOF ankle prosthesis that moves the motors and battery to the waist and drives the ankle through cables, reducing the mass on the leg to 0.803 kg. The design combines a unidirectional parallel elastic actuator (UPEA) with the cable drive, and its estimated metabolic cost is lower than linkage-based and previous cable-driven designs. A 1-DOF testbed with a load cell is being built to measure cable transmission loss.</p>
+      <p class="en">Designed a 2-DOF ankle prosthesis that moves the motors and battery to the waist and drives the ankle through cables, reducing the mass on the leg to 0.803 kg. The design combines a unidirectional parallel elastic actuator (UPEA) with the cable drive, and its estimated metabolic cost is lower than linkage-based and previous cable-driven designs. A 1-DOF testbed with a load cell is being built to measure cable transmission loss.</p>
       <p class="ko">모터와 배터리를 허리로 옮기고 케이블로 발목을 구동하는 2자유도 발목 의족을 설계하는 연구입니다. 다리 쪽 질량을 0.803 kg으로 줄였으며, 단방향 병렬 탄성 구동기(UPEA)를 결합하여 기존 링크형·케이블형 의족보다 낮은 대사 비용을 예측하였습니다. 현재 로드셀을 장착한 1자유도 테스트베드를 제작하여 케이블 전달 손실을 측정할 예정입니다.</p>
-      <span class="tag award">ICROS 2025 · Undergraduate Paper Award</span>
+      <span class="tag award" data-ko="ICROS 2025 · 학부생 논문상">ICROS 2025 · Undergraduate Paper Award</span>
       <span class="tag">ICCAS 2025</span>
       <span class="tag">IFAC World Congress 2026</span>
     </article>
 
     <article class="project">
-      <h3>3-DOF End-Effector Upper-Limb Rehabilitation Robot</h3>
+      <h3 data-ko="3자유도 엔드이펙터형 상지 재활로봇">3-DOF End-Effector Upper-Limb Rehabilitation Robot</h3>
       <div class="period">2025.09 – 2026.12</div>
       <div class="gallery">
         <img src="images/rehab-1.png" alt="Upper-limb rehabilitation robot" onerror="this.style.display='none'">
       </div>
-      <p>Developed an end-effector rehabilitation robot from mechanical design to system integration: workspace and link design, motor and harmonic-drive selection, lightweight I-beam links, and a compact drive module. Integrated the system on a Xenomai RTOS PC with CAN communication and formulated a cascade admittance-impedance controller with a spatial tilt-angle limit.</p>
+      <p class="en">Developed an end-effector rehabilitation robot from mechanical design to system integration: workspace and link design, motor and harmonic-drive selection, lightweight I-beam links, and a compact drive module. Integrated the system on a Xenomai RTOS PC with CAN communication and formulated a cascade admittance-impedance controller with a spatial tilt-angle limit.</p>
       <p class="ko">뇌졸중 환자의 상지 재활 훈련을 위한 3자유도 엔드이펙터형 재활로봇을 개발하는 연구입니다. 작업 공간과 링크 설계, 모터·하모닉 드라이브 선정, 경량 I-빔 링크와 구동 모듈 설계를 수행하였습니다. 이후 Xenomai RTOS PC와 CAN 통신으로 시스템을 통합하고, 공간 기울기 각도 제한을 포함한 어드미턴스-임피던스 캐스케이드 제어 구조를 설계하였습니다.</p>
-      <h4 class="vid-head">Real robot <span class="vid-note">joint PID position control · digital twin from encoder data (left) and camera (right)</span></h4>
+      <h4 class="vid-head" data-ko="실제 로봇 <span class='vid-note'>관절 PID 위치 제어 · 엔코더 데이터 기반 디지털 트윈(왼쪽)과 카메라 영상(오른쪽)</span>">Real robot <span class="vid-note">joint PID position control · digital twin from encoder data (left) and camera (right)</span></h4>
       <div class="vid-grid one">
         <figure class="vid">
           <video src="videos/rehab-real-circle-line.mp4" poster="videos/rehab-real-circle-line.jpg" autoplay muted loop playsinline preload="metadata"></video>
-          <figcaption>Vertical circle and line tracking</figcaption>
+          <figcaption data-ko="수직 원·직선 경로 추종">Vertical circle and line tracking</figcaption>
         </figure>
         <figure class="vid">
           <video src="videos/rehab-real-three-joints.mp4" poster="videos/rehab-real-three-joints.jpg" autoplay muted loop playsinline preload="metadata"></video>
-          <figcaption>All three joints, repeated round trips</figcaption>
+          <figcaption data-ko="세 관절 모두 반복 왕복">All three joints, repeated round trips</figcaption>
         </figure>
       </div>
-      <h4 class="vid-head">Controller simulation <span class="vid-note">MuJoCo · control laws from the paper · not experimental data</span></h4>
+      <h4 class="vid-head" data-ko="제어기 시뮬레이션 <span class='vid-note'>MuJoCo · 논문의 제어 법칙 적용 · 실험 데이터 아님</span>">Controller simulation <span class="vid-note">MuJoCo · control laws from the paper · not experimental data</span></h4>
       <div class="vid-grid three">
         <figure class="vid">
           <a href="videos/rehab-sim-admittance.mp4"><video src="videos/rehab-sim-admittance.mp4" poster="videos/rehab-sim-admittance.jpg" autoplay muted loop playsinline preload="metadata"></video></a>
-          <figcaption>Admittance: the push shifts the path</figcaption>
+          <figcaption data-ko="어드미턴스: 밀면 경로가 따라 움직임">Admittance: the push shifts the path</figcaption>
         </figure>
         <figure class="vid">
           <a href="videos/rehab-sim-impedance.mp4"><video src="videos/rehab-sim-impedance.mp4" poster="videos/rehab-sim-impedance.jpg" autoplay muted loop playsinline preload="metadata"></video></a>
-          <figcaption>Impedance: a virtual spring pulls it back</figcaption>
+          <figcaption data-ko="임피던스: 가상 스프링이 다시 끌어당김">Impedance: a virtual spring pulls it back</figcaption>
         </figure>
         <figure class="vid">
           <a href="videos/rehab-sim-tilt-limit.mp4"><video src="videos/rehab-sim-tilt-limit.mp4" poster="videos/rehab-sim-tilt-limit.jpg" autoplay muted loop playsinline preload="metadata"></video></a>
-          <figcaption>Spatial tilt-angle limit (15°)</figcaption>
+          <figcaption data-ko="공간 기울기 각도 제한 (15°)">Spatial tilt-angle limit (15°)</figcaption>
         </figure>
       </div>
       <span class="tag">ICNR 2026</span>
@@ -84,53 +85,53 @@
     </article>
 
     <article class="project">
-      <h3>Quadruped Strawberry-Harvesting Robot (Go2 + PiPER)</h3>
+      <h3 data-ko="사족보행 딸기 수확 로봇 (Go2 + PiPER)">Quadruped Strawberry-Harvesting Robot (Go2 + PiPER)</h3>
       <div class="period">2025.09 – 2026.12</div>
       <div class="gallery">
         <img src="images/go2-software.png" alt="Software architecture of the Go2 + PiPER strawberry-harvesting robot">
       </div>
-      <p>A strawberry-harvesting system that combines a Unitree Go2 quadruped with a PiPER 6-DOF arm. Worked on the Go2 side: a navigation stack with a Hesai JT128 LiDAR (GLIM SLAM, OctoMap 3D obstacle maps, frontier exploration, and Nav2 path planning), YOLO-based strawberry detection with a RealSense D435 that registers ripe strawberries on the map, and stopping next to a selected strawberry so the arm can harvest it. Because the 4 kg arm destabilized the default gait, an RL locomotion policy was trained in simulation with the added payload. Follow-up research showed that the z-axis drift comes from a tilted map frame and proposed a correction based on estimating that tilt.</p>
+      <p class="en">A strawberry-harvesting system that combines a Unitree Go2 quadruped with a PiPER 6-DOF arm. Worked on the Go2 side: a navigation stack with a Hesai JT128 LiDAR (GLIM SLAM, OctoMap 3D obstacle maps, frontier exploration, and Nav2 path planning), YOLO-based strawberry detection with a RealSense D435 that registers ripe strawberries on the map, and stopping next to a selected strawberry so the arm can harvest it. Because the 4 kg arm destabilized the default gait, an RL locomotion policy was trained in simulation with the added payload. Follow-up research showed that the z-axis drift comes from a tilted map frame and proposed a correction based on estimating that tilt.</p>
       <p class="ko">사족보행 로봇 Unitree Go2에 PiPER 6축 로봇팔을 얹어 딸기를 수확하는 시스템을 개발하는 연구입니다. Go2 쪽을 맡아 Hesai LiDAR JT128 기반 GLIM SLAM, OctoMap 3D 장애물 지도, 프론티어 탐사, Nav2 경로 계획으로 자율주행을 구성하고, RealSense D435와 YOLO로 익은 딸기를 인식해 지도에 등록한 뒤 선택한 딸기 옆에 정차하도록 하였습니다. 약 4 kg의 로봇팔 때문에 기본 보행이 불안정해져, 추가 하중을 반영한 시뮬레이션에서 강화학습 보행 정책을 학습하였습니다. 후속 연구에서 z축 오차가 지도 좌표계의 기울기에서 비롯됨을 밝히고, 기울기 추정 기반 보정 방법을 제안하였습니다.</p>
-      <h4 class="vid-head">Locomotion with the arm mounted <span class="vid-note">default Go2 gait (left) · RL policy trained with the added payload (right)</span></h4>
+      <h4 class="vid-head" data-ko="로봇팔 장착 상태의 보행 <span class='vid-note'>Go2 기본 보행(왼쪽) · 추가 하중을 반영해 학습한 강화학습 정책(오른쪽)</span>">Locomotion with the arm mounted <span class="vid-note">default Go2 gait (left) · RL policy trained with the added payload (right)</span></h4>
       <div class="vid-grid two">
         <figure class="vid">
           <a href="videos/go2-default-gait.mp4"><video src="videos/go2-default-gait.mp4" poster="videos/go2-default-gait.jpg" autoplay muted loop playsinline preload="metadata"></video></a>
-          <figcaption>Default gait: unstable under the 4 kg arm</figcaption>
+          <figcaption data-ko="기본 보행: 4 kg 로봇팔 때문에 불안정">Default gait: unstable under the 4 kg arm</figcaption>
         </figure>
         <figure class="vid">
           <a href="videos/go2-rl-gait.mp4"><video src="videos/go2-rl-gait.mp4" poster="videos/go2-rl-gait.jpg" autoplay muted loop playsinline preload="metadata"></video></a>
-          <figcaption>RL locomotion policy</figcaption>
+          <figcaption data-ko="강화학습 보행 정책">RL locomotion policy</figcaption>
         </figure>
       </div>
-      <h4 class="vid-head">Full demo <span class="vid-note">lab mock-up with model strawberries · sped up</span></h4>
+      <h4 class="vid-head" data-ko="전체 시연 <span class='vid-note'>연구실 모의 환경 · 모형 딸기 · 배속 재생</span>">Full demo <span class="vid-note">lab mock-up with model strawberries · sped up</span></h4>
       <div class="vid-grid two">
         <figure class="vid">
           <a href="videos/go2-explore-demo.mp4"><video src="videos/go2-explore-demo.mp4" poster="videos/go2-explore-demo.jpg" autoplay muted loop playsinline preload="metadata"></video></a>
-          <figcaption>Autonomous exploration, strawberry registration, and stopping at a target</figcaption>
+          <figcaption data-ko="자율 탐사, 딸기 위치 등록, 목표 딸기 옆 정차">Autonomous exploration, strawberry registration, and stopping at a target</figcaption>
         </figure>
         <figure class="vid">
           <a href="videos/go2-harvest-demo.mp4"><video src="videos/go2-harvest-demo.mp4" poster="videos/go2-harvest-demo.jpg" autoplay muted loop playsinline preload="metadata"></video></a>
-          <figcaption>Harvesting with the PiPER arm on the Go2</figcaption>
+          <figcaption data-ko="Go2 위 PiPER 로봇팔로 수확">Harvesting with the PiPER arm on the Go2</figcaption>
         </figure>
       </div>
       <span class="tag">KSME 2026</span>
     </article>
 
     <article class="project">
-      <h3>PORTY: Autonomous Port Security Patrol Robot</h3>
-      <div class="period">2025.06 – 2025.12 · Team project (4 members)</div>
+      <h3 data-ko="PORTY: 항만 자율 순찰 로봇">PORTY: Autonomous Port Security Patrol Robot</h3>
+      <div class="period" data-ko="2025.06 – 2025.12 · 4인 팀 프로젝트">2025.06 – 2025.12 · Team project (4 members)</div>
       <div class="gallery">
         <img src="images/porty-1.gif" alt="PORTY patrol robot" onerror="this.style.display='none'">
       </div>
-      <p>Handled sensor integration (Arduino, Jetson Orin Nano), drive-unit design, and LiDAR SLAM with Nav2 for an outdoor patrol robot that detects intruders, fire, toxic gas, and road cracks.</p>
+      <p class="en">Handled sensor integration (Arduino, Jetson Orin Nano), drive-unit design, and LiDAR SLAM with Nav2 for an outdoor patrol robot that detects intruders, fire, toxic gas, and road cracks.</p>
       <p class="ko">항만에서 침입자, 화재, 유독가스, 도로 균열을 감지하는 실외 순찰 로봇을 개발하는 4인 팀 프로젝트입니다. 센서 통합(Arduino, Jetson Orin Nano), 구동부 설계, LiDAR SLAM과 Nav2 자율주행을 담당하였습니다.</p>
-      <span class="tag award">Encouragement Award (KMA Chairman's Award)</span>
-      <span class="tag">Smart Maritime Logistics × ICT Mentoring</span>
+      <span class="tag award" data-ko="장려상 (한국능률협회장상)">Encouragement Award (KMA Chairman's Award)</span>
+      <span class="tag" data-ko="스마트해운물류 × ICT 멘토링">Smart Maritime Logistics × ICT Mentoring</span>
       <span class="tag">ACK 2025</span>
     </article>
   </main>
 
-  <footer>Contact: <a href="mailto:gusgmltjqqq@gmail.com">gusgmltjqqq@gmail.com</a></footer>
+  <footer><span data-ko="연락처:">Contact:</span> <a href="mailto:gusgmltjqqq@gmail.com">gusgmltjqqq@gmail.com</a></footer>
   <script>
     // 사진 비율에 맞춰 폭을 나눠서, 자르지 않고 높이를 맞춤
     document.querySelectorAll('.project .gallery img').forEach(function (img) {
@@ -143,5 +144,6 @@
     });
   </script>
   <script src="lightbox.js?v=2"></script>
+  <script src="lang.js?v=1"></script>
 </body>
 </html>

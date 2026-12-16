@@ -307,3 +307,17 @@ figure.vid a:hover video { opacity: .92; }
   object-fit: contain; border-radius: 8px; box-shadow: 0 10px 40px rgba(0,0,0,.4); background: #000;
 }
 .lb-stage img { background: transparent; }
+
+/* ---------- Language toggle ---------- */
+html:not(.lang-ko) .ko { display: none; }
+html.lang-ko .en { display: none; }
+html.lang-ko p.ko, html.lang-ko ul.ko { color: var(--text); font-size: inherit; line-height: inherit; }
+html.lang-ko p.highlight.ko { color: var(--red); }
+.nav li.lang-li { display: flex; align-items: center; }
+.lang-btn {
+  font: inherit; font-size: 13px; font-weight: 600; line-height: 1;
+  color: var(--muted); background: var(--card);
+  border: 1px solid var(--line); border-radius: 999px;
+  padding: 6px 11px; cursor: pointer;
+}
+.lang-btn:hover { color: var(--text); border-color: var(--faint); }
