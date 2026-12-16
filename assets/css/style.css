@@ -525,3 +525,9 @@ main.paper .chip:hover { text-decoration: none; border-color: #1d4ed8; color: #1
 @media (prefers-color-scheme: dark) { .rsec.boxed { border-color: #2f3849; } }
 /* Same-size image area in every interest card (images come in 4:3 and 16:10) */
 .interest-grid .interest .zoom img { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: #fff; }
+/* Home: grouped interests, sub-line lighter than the group name */
+ul.interests > li { margin-bottom: 10px; }
+ul.interests ul { list-style: none; padding-left: 0; margin-top: 2px; }
+ul.interests ul li { font-weight: 400; text-decoration: none; color: var(--muted, #6b7280); font-size: .95em; margin-bottom: 0; }
+ul.interests > li { text-decoration: none; }
+ul.interests .ig { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
