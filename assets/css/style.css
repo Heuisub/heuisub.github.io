@@ -389,7 +389,7 @@ body.wide main > h1 { max-width: none; margin-left: 0; margin-right: 0; }
 .rsec-body .banner { margin-top: 20px; aspect-ratio: 16 / 6; }
 
 /* Research: fold descriptions, click title to open */
-.interest-grid { align-items: start; }
+.interest-grid { align-items: stretch; }
 .interest.fold .desc { display: none; margin-top: 8px; }
 .interest.fold.open .desc { display: block; animation: foldIn .18s ease-out; }
 @keyframes foldIn { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
@@ -523,3 +523,5 @@ main.paper .chip:hover { text-decoration: none; border-color: #1d4ed8; color: #1
 .rsec.boxed .interest { background: #fff; }
 @media (max-width: 900px) { .rsec.boxed { padding: 18px; border-radius: 12px; } }
 @media (prefers-color-scheme: dark) { .rsec.boxed { border-color: #2f3849; } }
+/* Same-size image area in every interest card (images come in 4:3 and 16:10) */
+.interest-grid .interest .zoom img { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: #fff; }
