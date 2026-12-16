@@ -7,29 +7,30 @@ permalink: /blog.html
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Blog · Heuisub Hyeon</title>
-  <link rel="stylesheet" href="style.css?v=15">
+  <link rel="stylesheet" href="style.css?v=19">
+<script>try{if(localStorage.getItem("lang")==="ko")document.documentElement.classList.add("lang-ko")}catch(e){}</script>
 </head>
 <body>
   <header>
     <nav class="nav">
-      <a class="brand" href="index.html">Heuisub Hyeon</a>
+      <a class="brand" href="index.html" data-ko="현희섭">Heuisub Hyeon</a>
       <ul>
-        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html" data-ko="홈">Home</a></li>
         <li class="has-sub">
-          <a href="research.html">Research ▾</a>
+          <a href="research.html" data-ko="연구 ▾">Research ▾</a>
           <ul class="sub">
-            <li><a href="undergraduate.html">Undergraduate Research</a></li>
+            <li><a href="undergraduate.html" data-ko="학부 연구">Undergraduate Research</a></li>
           </ul>
         </li>
-        <li><a href="publication.html">Publication</a></li>
-        <li><a class="active" href="blog.html">Blog</a></li>
+        <li><a href="publication.html" data-ko="논문">Publication</a></li>
+        <li><a class="active" href="blog.html" data-ko="블로그">Blog</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
-    <h1>Blog</h1>
-    <p class="muted">Notes on robotics, locomotion, and things I'm learning.</p>
+    <h1 data-ko="블로그">Blog</h1>
+    <p class="muted" data-ko="로봇, 보행, 그리고 공부하며 배운 것들을 기록합니다.">Notes on robotics, locomotion, and things I'm learning.</p>
 
     <ul class="post-list">
       {% for post in site.posts %}
@@ -42,9 +43,10 @@ permalink: /blog.html
       </li>
       {% endfor %}
     </ul>
-    {% if site.posts.size == 0 %}<p class="muted">No posts yet.</p>{% endif %}
+    {% if site.posts.size == 0 %}<p class="muted" data-ko="아직 글이 없습니다.">No posts yet.</p>{% endif %}
   </main>
 
-  <footer>Contact: <a href="mailto:gusgmltjqqq@gmail.com">gusgmltjqqq@gmail.com</a></footer>
+  <footer><span data-ko="연락처:">Contact:</span> <a href="mailto:gusgmltjqqq@gmail.com">gusgmltjqqq@gmail.com</a></footer>
+  <script src="lang.js?v=1"></script>
 </body>
 </html>

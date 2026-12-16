@@ -4,32 +4,33 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title }} · Heuisub Hyeon</title>
-  <link rel="stylesheet" href="/style.css?v=15">
+  <link rel="stylesheet" href="/style.css?v=19">
   {% if page.math %}
   <script>window.MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] } };</script>
   <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
   {% endif %}
+<script>try{if(localStorage.getItem("lang")==="ko")document.documentElement.classList.add("lang-ko")}catch(e){}</script>
 </head>
 <body>
   <header>
     <nav class="nav">
-      <a class="brand" href="/index.html">Heuisub Hyeon</a>
+      <a class="brand" href="/index.html" data-ko="현희섭">Heuisub Hyeon</a>
       <ul>
-        <li><a href="/index.html">Home</a></li>
+        <li><a href="/index.html" data-ko="홈">Home</a></li>
         <li class="has-sub">
-          <a href="/research.html">Research ▾</a>
+          <a href="/research.html" data-ko="연구 ▾">Research ▾</a>
           <ul class="sub">
-            <li><a href="/undergraduate.html">Undergraduate Research</a></li>
+            <li><a href="/undergraduate.html" data-ko="학부 연구">Undergraduate Research</a></li>
           </ul>
         </li>
-        <li><a href="/publication.html">Publication</a></li>
-        <li><a class="active" href="/blog.html">Blog</a></li>
+        <li><a href="/publication.html" data-ko="논문">Publication</a></li>
+        <li><a class="active" href="/blog.html" data-ko="블로그">Blog</a></li>
       </ul>
     </nav>
   </header>
 
   <main class="post">
-    <p class="muted"><a href="/blog.html">Blog</a> ›</p>
+    <p class="muted"><a href="/blog.html" data-ko="블로그">Blog</a> ›</p>
     <h1>{{ page.title }}</h1>
     <p class="post-meta">{{ page.date | date: "%Y.%m.%d" }}{% if page.tags %} · {% for t in page.tags %}<span class="tag">{{ t }}</span>{% endfor %}{% endif %}</p>
     <article class="post-body">
@@ -38,6 +39,7 @@
     <p class="post-back"><a href="/blog.html">← All posts</a></p>
   </main>
 
-  <footer>Contact: <a href="mailto:gusgmltjqqq@gmail.com">gusgmltjqqq@gmail.com</a></footer>
+  <footer><span data-ko="연락처:">Contact:</span> <a href="mailto:gusgmltjqqq@gmail.com">gusgmltjqqq@gmail.com</a></footer>
+  <script src="/lang.js?v=1"></script>
 </body>
 </html>

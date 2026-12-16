@@ -4,42 +4,43 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Research · Heuisub Hyeon</title>
-  <link rel="stylesheet" href="style.css?v=15">
+  <link rel="stylesheet" href="style.css?v=19">
+<script>try{if(localStorage.getItem("lang")==="ko")document.documentElement.classList.add("lang-ko")}catch(e){}</script>
 </head>
 <body>
   <header>
     <nav class="nav">
-      <a class="brand" href="index.html">Heuisub Hyeon</a>
+      <a class="brand" href="index.html" data-ko="현희섭">Heuisub Hyeon</a>
       <ul>
-        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html" data-ko="홈">Home</a></li>
         <li class="has-sub">
-          <a class="active" href="research.html">Research ▾</a>
+          <a class="active" href="research.html" data-ko="연구 ▾">Research ▾</a>
           <ul class="sub">
-            <li><a href="undergraduate.html">Undergraduate Research</a></li>
+            <li><a href="undergraduate.html" data-ko="학부 연구">Undergraduate Research</a></li>
           </ul>
         </li>
-        <li><a href="publication.html">Publication</a></li>
-        <li><a href="blog.html">Blog</a></li>
+        <li><a href="publication.html" data-ko="논문">Publication</a></li>
+        <li><a href="blog.html" data-ko="블로그">Blog</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
-    <h1>Research</h1>
+    <h1 data-ko="연구">Research</h1>
 
-    <h2>Research Interests</h2>
-    <p>My research focuses on understanding human locomotion and developing robust, adaptive locomotion strategies for humanoid robots, with an emphasis on stability, adaptation to challenging terrain, and efficient movement. The long-term goal is humanoid robots that can work reliably in environments too dangerous or difficult for humans.</p>
+    <h2 data-ko="연구 관심 분야">Research Interests</h2>
+    <p class="en">My research focuses on understanding human locomotion and developing robust, adaptive locomotion strategies for humanoid robots, with an emphasis on stability, adaptation to challenging terrain, and efficient movement. The long-term goal is humanoid robots that can work reliably in environments too dangerous or difficult for humans.</p>
     <p class="ko">저의 연구 관심 분야는 인간의 보행을 이해하고, 휴머노이드 로봇을 위한 강인하고 적응적인 보행 전략을 개발하는 데 있습니다. 특히 인간과 로봇이 어떻게 안정성을 유지하고, 까다로운 환경에 적응하며, 효율적으로 움직이는지에 관심이 있습니다. 장기적으로는 인간에게 위험하거나 접근하기 어려운 환경에서도 신뢰성 있게 작업할 수 있는 휴머노이드 로봇 개발에 기여하는 것이 목표입니다.</p>
 
     <img class="banner" src="images/research-main.jpg" alt="Research overview" onerror="this.style.display='none'">
 
-    <h2>1. Robust Locomotion in Challenging Environments</h2>
+    <h2 data-ko="1. 극한 환경에서의 강인한 보행">1. Robust Locomotion in Challenging Environments</h2>
 
     <article class="interest">
       <a class="zoom" href="images/interest-terrain.png"><img src="images/interest-terrain.png" alt="" onerror="this.parentNode.style.display='none'"></a>
       <div>
-        <h3>Adaptive locomotion on uneven and extreme terrain</h3>
-        <p>Locomotion strategies for surfaces such as sand, mud, and ice — adjusting movement to the terrain while maintaining stability.</p>
+        <h3 data-ko="험지와 극한 지형에서의 적응형 보행">Adaptive locomotion on uneven and extreme terrain</h3>
+        <p class="en">Locomotion strategies for surfaces such as sand, mud, and ice — adjusting movement to the terrain while maintaining stability.</p>
         <p class="ko">모래, 진흙, 빙판 등 까다로운 지면에서도 휴머노이드 로봇이 이동할 수 있도록 하는 적응형 보행 전략을 탐구합니다. 다양한 지형 조건의 변화에 따라 움직임을 조절하면서 안정성과 강인성을 유지하는 데 중점을 둡니다.</p>
       </div>
     </article>
@@ -47,8 +48,8 @@
     <article class="interest">
       <a class="zoom" href="images/interest-balance.png"><img src="images/interest-balance.png" alt="" onerror="this.parentNode.style.display='none'"></a>
       <div>
-        <h3>Balance control and recovery from external disturbances</h3>
-        <p>How humans and robots recover from external pushes or impacts, and control strategies that prevent falls.</p>
+        <h3 data-ko="외란에 대한 균형 제어와 회복">Balance control and recovery from external disturbances</h3>
+        <p class="en">How humans and robots recover from external pushes or impacts, and control strategies that prevent falls.</p>
         <p class="ko">인간과 휴머노이드 로봇이 외부에서 가해지는 밀림이나 충격과 같은 예상치 못한 외란에 대해 어떻게 균형을 유지하고 회복하는지 이해하고자 합니다. 이를 바탕으로 낙상을 방지하기 위해 신속하고 효과적으로 균형을 회복할 수 있는 제어 전략을 개발하는 데 관심이 있습니다.</p>
       </div>
     </article>
@@ -56,19 +57,28 @@
     <article class="interest">
       <a class="zoom" href="images/interest-blind.png"><img src="images/interest-blind.png" alt="" onerror="this.parentNode.style.display='none'"></a>
       <div>
-        <h3>Blind locomotion relying on proprioception</h3>
-        <p>Walking when vision is unavailable, using proprioceptive feedback such as joint states and body motion.</p>
+        <h3 data-ko="고유수용감각에 의존하는 blind locomotion">Blind locomotion relying on proprioception</h3>
+        <p class="en">Walking when vision is unavailable, using proprioceptive feedback such as joint states and body motion.</p>
         <p class="ko">시각 정보가 제한되거나 사용할 수 없는 환경에서도 휴머노이드 로봇이 이동할 수 있도록 하는 연구입니다. 관절 상태와 신체 움직임 등의 고유수용감각 피드백을 활용하여 시각적 인식에 의존하지 않고 안정적인 보행을 유지하는 방법을 탐구합니다.</p>
       </div>
     </article>
 
-    <h2>2. Human-Inspired Locomotion &amp; Motor Learning</h2>
+    <article class="interest">
+      <a class="zoom" href="images/interest-safe-falling.png?v=3"><img src="images/interest-safe-falling.png?v=3" alt="" onerror="this.parentNode.style.display='none'"></a>
+      <div>
+        <h3 data-ko="손상을 최소화하는 안전한 넘어짐">Safe falling that minimizes damage</h3>
+        <p class="en">Fall strategies that reduce damage when a fall cannot be avoided — choosing the fall direction, the order of ground contact, and joint compliance at impact.</p>
+        <p class="ko">넘어짐을 피할 수 없을 때 로봇과 주변의 손상을 줄이는 넘어짐 전략을 탐구합니다. 넘어지는 방향, 몸이 땅에 닿는 순서, 충돌 순간 관절의 유연성을 조절하는 방법에 관심이 있습니다.</p>
+      </div>
+    </article>
+
+    <h2 data-ko="2. 인간 모사 보행과 운동 학습">2. Human-Inspired Locomotion &amp; Motor Learning</h2>
 
     <article class="interest">
       <a class="zoom" href="images/interest-gait.png"><img src="images/interest-gait.png" alt="" onerror="this.parentNode.style.display='none'"></a>
       <div>
-        <h3>Gait transitions across speeds</h3>
-        <p>How gait changes with speed, especially the transition from walking to running.</p>
+        <h3 data-ko="속도에 따른 보행 전환">Gait transitions across speeds</h3>
+        <p class="en">How gait changes with speed, especially the transition from walking to running.</p>
         <p class="ko">이동 속도가 증가함에 따라 보행 패턴이 어떻게 변화하는지, 특히 걷기에서 달리기로 전환되는 과정에 관심이 있습니다. 다양한 이동 속도에 적응하면서 부드럽고 안정적인 보행 패턴 전환을 구현하는 것을 목표로 합니다.</p>
       </div>
     </article>
@@ -76,8 +86,8 @@
     <article class="interest">
       <a class="zoom" href="images/interest-optimality.png"><img src="images/interest-optimality.png" alt="" onerror="this.parentNode.style.display='none'"></a>
       <div>
-        <h3>Optimality principles</h3>
-        <p>How humans select efficient gaits by balancing energy, effort, and impact, and how these principles can inform robot gait generation.</p>
+        <h3 data-ko="최적성 원리">Optimality principles</h3>
+        <p class="en">How humans select efficient gaits by balancing energy, effort, and impact, and how these principles can inform robot gait generation.</p>
         <p class="ko">인간이 에너지 소비, 신체적 노력, 충격력 등을 조절하면서 어떻게 효율적인 보행 패턴을 자연스럽게 선택하는지 탐구합니다. 이러한 원리를 바탕으로 휴머노이드 로봇의 보행을 더욱 효율적이고 자연스럽게 만드는 방법을 연구하고자 합니다.</p>
       </div>
     </article>
@@ -85,34 +95,72 @@
     <article class="interest">
       <a class="zoom" href="images/interest-development.png"><img src="images/interest-development.png" alt="" onerror="this.parentNode.style.display='none'"></a>
       <div>
-        <h3>Developmental learning</h3>
-        <p>How human motor skills progress from crawling and standing to walking, and learning strategies that let robots acquire increasingly complex skills.</p>
+        <h3 data-ko="발달 학습">Developmental learning</h3>
+        <p class="en">How human motor skills progress from crawling and standing to walking, and learning strategies that let robots acquire increasingly complex skills.</p>
         <p class="ko">인간이 기어가기와 서기에서 걷기에 이르기까지 운동 능력을 점진적으로 발달시키는 과정을 탐구합니다. 이러한 발달 과정에서 영감을 받아 휴머노이드 로봇이 점차 복잡한 운동 능력을 습득할 수 있도록 하는 학습 전략을 연구하고자 합니다.</p>
       </div>
     </article>
 
-    <h2>3. Sim-to-Real Transfer for Robotic Locomotion</h2>
-
     <article class="interest">
-      <a class="zoom" href="images/interest-sim2real.png"><img src="images/interest-sim2real.png" alt="" onerror="this.parentNode.style.display='none'"></a>
+      <a class="zoom" href="images/interest-multisensory.png"><img src="images/interest-multisensory.png" alt="" onerror="this.parentNode.style.display='none'"></a>
       <div>
-        <p>Methods for narrowing the gap between simulation and real robots, combining robot dynamics, physics-based modeling, and learning-based approaches.</p>
-        <p class="ko">로봇 보행에서 시뮬레이션과 실제 환경 사이의 차이를 줄이는 방법을 탐구합니다. 로봇 동역학, 물리 기반 모델링, 학습 기반 접근법을 활용하여 시뮬레이션에서 개발한 보행 전략을 실제 로봇에도 안정적으로 적용하는 것을 목표로 합니다.</p>
+        <h3 data-ko="균형을 위한 다중 감각 통합">Multisensory integration for balance</h3>
+        <p class="en">How humans combine vision, vestibular, and proprioceptive cues for balance and re-weight them when one is lost, and how robots can do the same when a sensor fails.</p>
+        <p class="ko">사람이 시각, 전정감각, 고유수용감각을 어떻게 통합해 균형을 잡고, 눈을 감았을 때처럼 감각 하나를 잃으면 어떻게 대처하는지 탐구합니다. 이를 바탕으로 센서가 고장 나도 균형을 유지하는 로봇을 만들고자 합니다.</p>
       </div>
     </article>
 
-    <h2>Research Experience</h2>
+    <h2 data-ko="3. 실제 로봇을 위한 제어 방법의 비교와 이해">3. Understanding Control Methods for Real Robots</h2>
+
+    <article class="interest">
+      <a class="zoom" href="images/interest-control-compare.png"><img src="images/interest-control-compare.png" alt="" onerror="this.parentNode.style.display='none'"></a>
+      <div>
+        <h3 data-ko="동역학 관점에서 본 제어 방법 비교">Comparing control methods through the lens of dynamics</h3>
+        <p class="en">Systematically comparing model-based, learning-based, and hybrid controllers on real robots, and understanding from the robot's dynamics why each one succeeds or fails.</p>
+        <p class="ko">모델 기반, 학습 기반, 두 방식을 결합한 제어기를 실제 로봇에서 체계적으로 비교하고, 각각이 왜 성공하거나 실패하는지 로봇의 동역학 관점에서 이해하고자 합니다.</p>
+      </div>
+    </article>
+
+    <article class="interest">
+      <a class="zoom" href="images/interest-sim2real.png?v=2"><img src="images/interest-sim2real.png?v=2" alt="" onerror="this.parentNode.style.display='none'"></a>
+      <div>
+        <h3 data-ko="Sim-to-Real 전이">Sim-to-Real transfer</h3>
+        <p class="en">One such approach: narrowing the gap between simulation and real robots by combining robot dynamics, physics-based modeling, and learning.</p>
+        <p class="ko">그중 한 가지 방법으로, 로봇 동역학, 물리 기반 모델링, 학습 기반 접근법을 활용해 시뮬레이션에서 개발한 보행 전략을 실제 로봇에도 안정적으로 적용하는 방법을 탐구합니다.</p>
+      </div>
+    </article>
+
+    <h2 data-ko="4. 보행 로봇을 위한 하드웨어">4. Hardware for Legged Robots</h2>
+
+    <article class="interest">
+      <div>
+        <h3 data-ko="구동기 모델링과 시스템 식별">Actuator modeling and system identification</h3>
+        <p class="en">Identifying the real characteristics of motors and joints, such as friction, backlash, and torque limits, so that controllers behave on hardware as they do in models.</p>
+        <p class="ko">모터와 관절의 마찰, 백래시, 토크 한계 같은 실제 특성을 식별해 모델과 실제 로봇의 차이를 줄이는 방법을 탐구합니다. 정확한 구동기 모델은 어떤 제어 방법을 쓰든 성능의 바탕이 된다고 생각합니다.</p>
+      </div>
+    </article>
+
+    <article class="interest">
+      <div>
+        <h3 data-ko="하드웨어와 제어의 공동 설계">Hardware–control co-design</h3>
+        <p class="en">Designing legs and actuators together with the controller, including compliant and elastic actuation that absorbs impact and stores energy.</p>
+        <p class="ko">다리 구조와 구동기를 제어기와 함께 설계하는 방법에 관심이 있습니다. 특히 충격을 흡수하고 에너지를 저장하는 탄성·유연 구동 방식을 탐구합니다.</p>
+      </div>
+    </article>
+
+    <h2 data-ko="연구 경력">Research Experience</h2>
     <a class="link-card" href="undergraduate.html">
-      <strong>Undergraduate Research →</strong>
-      <span class="muted">Sejong University · Ankle prosthesis, rehabilitation robot, quadruped SLAM, patrol robot</span>
+      <strong data-ko="학부 연구 →">Undergraduate Research →</strong>
+      <span class="muted" data-ko="세종대학교 · 발목 의족, 상지 재활로봇, 사족보행 딸기 수확 로봇, 항만 순찰 로봇">Sejong University · Ankle prosthesis, rehabilitation robot, quadruped harvesting robot, patrol robot</span>
     </a>
     <div class="link-card disabled">
-      <strong>Graduate Research</strong>
-      <span class="muted">To be added later.</span>
+      <strong data-ko="대학원 연구">Graduate Research</strong>
+      <span class="muted" data-ko="추후 추가 예정입니다.">To be added later.</span>
     </div>
   </main>
 
-  <footer>Contact: <a href="mailto:gusgmltjqqq@gmail.com">gusgmltjqqq@gmail.com</a></footer>
-  <script src="lightbox.js?v=2"></script>
+  <footer><span data-ko="연락처:">Contact:</span> <a href="mailto:gusgmltjqqq@gmail.com">gusgmltjqqq@gmail.com</a></footer>
+  <script src="lightbox.js?v=3"></script>
+  <script src="lang.js?v=1"></script>
 </body>
 </html>

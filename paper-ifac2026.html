@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cable-Driven 2-DOF Ankle Prosthesis (IFAC 2026) · Heuisub Hyeon</title>
+  <link rel="stylesheet" href="style.css?v=19">
+<script>try{if(localStorage.getItem("lang")==="ko")document.documentElement.classList.add("lang-ko")}catch(e){}</script>
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a class="brand" href="index.html" data-ko="현희섭">Heuisub Hyeon</a>
+      <ul>
+        <li><a href="index.html" data-ko="홈">Home</a></li>
+        <li class="has-sub">
+          <a href="research.html" data-ko="연구 ▾">Research ▾</a>
+          <ul class="sub">
+            <li><a href="undergraduate.html" data-ko="학부 연구">Undergraduate Research</a></li>
+          </ul>
+        </li>
+        <li><a class="active" href="publication.html" data-ko="논문">Publication</a></li>
+        <li><a href="blog.html" data-ko="블로그">Blog</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="paper">
+    <p class="muted"><a href="publication.html" data-ko="논문">Publication</a> › IFAC 2026</p>
+
+    <h1 class="paper-title">Design of a Cable-Driven 2-DOF Ankle Prosthesis for Reduced Distal Mass and Metabolic Cost</h1>
+    <p class="paper-authors"><u>Heuisub Hyeon</u><sup>†</sup>, Hyunsoo Woo<sup>*</sup></p>
+    <p class="muted paper-venue">23rd IFAC World Congress · Busan, Korea · Aug. 2026 · <span data-ko="구두 발표">Oral</span></p>
+
+    <div class="tldr">
+      <strong>TL;DR</strong>
+      <p class="en">Move the heavy motors and battery from the leg to the waist and drive the ankle through cables. The leg carries only 0.803 kg, and the model predicts a lower metabolic cost than both a linkage-based and an earlier cable-driven prosthesis.</p>
+      <p class="ko">무거운 모터와 배터리를 다리에서 허리로 옮기고, 케이블로 발목을 움직입니다. 다리에 남는 무게는 0.803 kg뿐이고, 모델 계산상 기존 링크형·케이블형 의족보다 보행 대사 비용이 낮습니다.</p>
+    </div>
+
+    <div class="stats">
+      <div><b>0.803 kg</b><span data-ko="다리 쪽 질량 (발 0.503 + 정강이 0.3)">distal mass (foot 0.503 + shank 0.3)</span></div>
+      <div><b>266 Nm</b><span data-ko="최대 토크 (목표 105 Nm)">peak torque (target 105 Nm)</span></div>
+      <div><b>387 deg/s</b><span data-ko="최대 각속도 (목표 330 deg/s)">peak angular velocity (target 330 deg/s)</span></div>
+      <div><b>2-DOF</b><span data-ko="배굴·저굴 + 내번·외번">dorsi/plantarflexion + inversion/eversion</span></div>
+    </div>
+
+    <figure class="paper-fig">
+      <img src="images/papers/ifac2026-structure.png" alt="Structure and wearing configuration of the cable-driven ankle prosthesis">
+      <figcaption data-ko="(a) 전체 구성 (b) 착용 모습 (c) 케이블 구동부 (d) 구동기 단면 (e) 두 모터를 같이/반대로 감아 만드는 2자유도 움직임">(a) Overall system (b) Wearing configuration (c) Cable actuation (d) Actuator cross-section (e) 2-DOF motion from symmetric / asymmetric cable winding</figcaption>
+    </figure>
+
+    <h2 data-ko="왜 필요한가">Motivation</h2>
+    <ul class="en">
+      <li>Powered ankle prostheses usually put the motor, transmission, and battery on the leg, so the amputee swings a heavy foot with every step.</li>
+      <li>Mass at the foot is expensive: walking cost rises about 4&times; faster per kg at the foot (0.20 W/kg per kg) than at the waist (0.045).</li>
+      <li>Below-knee amputations in Korea rose from 16,085 (2011) to 26,597 (2020).</li>
+    </ul>
+    <ul class="ko">
+      <li>전동 의족은 보통 모터, 감속기, 배터리가 다리에 달려 있어서, 걸을 때마다 무거운 발을 휘둘러야 합니다.</li>
+      <li>발에 붙은 무게는 비쌉니다. 같은 1 kg이라도 발에 달면 허리보다 보행 비용이 약 4배 빠르게 늘어납니다 (0.20 vs 0.045 W/kg).</li>
+      <li>국내 무릎 아래 절단 환자는 2011년 16,085명에서 2020년 26,597명으로 늘었습니다.</li>
+    </ul>
+
+    <h2 data-ko="핵심 아이디어">Key idea</h2>
+    <ul class="en">
+      <li><b>Waist-mounted actuators:</b> two motors with harmonic drives and the battery (2.160 kg) sit on the lower back; cables run down the thigh and shank to the foot.</li>
+      <li><b>Cable drive + UPEA:</b> a unidirectional parallel elastic actuator at the ankle stores energy, and unlike a series elastic actuator it fits a cable drive because the spring stays at the joint.</li>
+      <li><b>2-DOF from two cables:</b> winding both cables together gives dorsi/plantarflexion; winding them oppositely tilts the foot for inversion/eversion on slopes and uneven ground.</li>
+    </ul>
+    <ul class="ko">
+      <li><b>허리에 단 구동부:</b> 모터 두 개, 하모닉 드라이브, 배터리(2.160 kg)를 허리 뒤에 두고, 케이블이 허벅지와 정강이를 따라 발까지 내려갑니다.</li>
+      <li><b>케이블 + UPEA:</b> 발목에 단방향 병렬 탄성 구동기(UPEA)를 두어 에너지를 저장합니다. 스프링이 관절에 그대로 있어서, 직렬 탄성 구동기(SEA)와 달리 케이블 구동과 잘 맞습니다.</li>
+      <li><b>케이블 두 줄로 2자유도:</b> 두 케이블을 같이 감으면 발등을 들고 내리고(배굴·저굴), 반대로 감으면 발이 옆으로 기울어(내번·외번) 경사나 울퉁불퉁한 지면에 대응합니다.</li>
+    </ul>
+
+    <h2 data-ko="결과">Results</h2>
+    <p class="en">Estimated from the selected motor (Maxon EC-i60S), harmonic drive (CSF-17-80), and drum geometry, with a 40% cable loss assumed:</p>
+    <p class="ko">선정한 모터(Maxon EC-i60S), 하모닉 드라이브(CSF-17-80), 드럼 치수로 계산했고, 케이블 손실 40%를 가정했습니다.</p>
+    <div class="table-wrap">
+      <table class="paper-table">
+        <thead><tr><th></th><th data-ko="본 연구 (케이블, 허리 구동부)">This work (cable, waist)</th><th data-ko="링크형 (Jang 2021)">Linkage (Jang 2021)</th><th data-ko="케이블형 (Ficanha 2016)">Cable (Ficanha 2016)</th></tr></thead>
+        <tbody>
+          <tr><td data-ko="전체 무게">Total mass</td><td>2.963 kg</td><td>2.252 kg</td><td>3.330 kg</td></tr>
+          <tr><td data-ko="다리 쪽 무게">Distal mass</td><td><b>0.803 kg</b></td><td>2.252 kg</td><td>1.130 kg</td></tr>
+          <tr><td data-ko="예상 대사 비용">Net metabolic cost</td><td><b>9.6606 W/kg</b></td><td>9.6735 W/kg</td><td>9.6873 W/kg</td></tr>
+          <tr><td data-ko="본 연구 대비 절약 (한 걸음)">Saved by this work, per step</td><td>–</td><td>0.54 J (0.6%)</td><td>1.12 J (1.2%)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul class="en">
+      <li>The total system is heavier, but moving mass up the body more than pays for it.</li>
+      <li>Over 5,000 steps the savings add up to about 2,700 J and 5,600 J, roughly 30 and 62 steps of walking energy.</li>
+    </ul>
+    <ul class="ko">
+      <li>전체 무게는 늘었지만, 무게를 몸 위쪽으로 옮긴 효과가 그보다 큽니다.</li>
+      <li>5,000걸음 기준으로 약 2,700 J, 5,600 J를 아끼며, 이는 각각 약 30걸음, 62걸음을 걷는 에너지입니다.</li>
+    </ul>
+
+    <h2 data-ko="다음 단계: 1자유도 테스트베드">Next step: 1-DOF testbed</h2>
+    <figure class="paper-fig narrow">
+      <img src="images/papers/ifac2026-testbed.png" alt="CAD model of the 1-DOF cable testbed">
+      <figcaption data-ko="(a) 전체 구성 (b) 케이블 경로의 로드셀 (c) 스프링 변위로 링크 쪽 힘을 추정하는 기구">(a) Overall setup (b) Load cell on the cable path (c) Link-side mechanism estimating force from spring displacement</figcaption>
+    </figure>
+    <p class="en">Before building the full prosthesis, a 1-DOF testbed with a 1 m cable path (waist-to-ankle height of Korean males) measures tension loss between the actuator and the link, and checks for cable slip or derailment over the ankle's range of motion.</p>
+    <p class="ko">전체 의족을 만들기 전에, 허리에서 발목까지 길이(한국 남성 평균)인 1 m 케이블 경로를 가진 1자유도 테스트베드로 구동부와 링크 사이의 장력 손실을 재고, 발목 가동 범위 전체에서 케이블이 미끄러지거나 빠지지 않는지 확인합니다.</p>
+
+    <h2>BibTeX</h2>
+    <pre class="bibtex">@inproceedings{hyeon2026cable,
+  title     = {Design of a Cable-Driven 2-DOF Ankle Prosthesis for Reduced Distal Mass and Metabolic Cost},
+  author    = {Hyeon, Heuisub and Woo, Hyunsoo},
+  booktitle = {Proc. 23rd IFAC World Congress},
+  address   = {Busan, Korea},
+  year      = {2026}
+}</pre>
+  </main>
+
+  <footer><span data-ko="연락처:">Contact:</span> <a href="mailto:gusgmltjqqq@gmail.com">gusgmltjqqq@gmail.com</a></footer>
+  <script src="lightbox.js?v=3"></script>
+  <script src="lang.js?v=1"></script>
+</body>
+</html>

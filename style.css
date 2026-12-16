@@ -250,8 +250,9 @@ h2 + .project { border-top: 1px solid var(--line); padding-top: 24px; }
 .vid-note { font-weight: 400; color: var(--muted); font-size: 13px; margin-left: 6px; }
 .vid-grid { display: grid; gap: 12px; margin-bottom: 8px; }
 .vid-grid.one { grid-template-columns: 1fr; }
+.vid-grid.two { grid-template-columns: repeat(2, 1fr); }
 .vid-grid.three { grid-template-columns: repeat(3, 1fr); }
-@media (max-width: 640px) { .vid-grid.three { grid-template-columns: 1fr; } .vid-note { display: block; margin: 2px 0 0; } }
+@media (max-width: 640px) { .vid-grid.two, .vid-grid.three { grid-template-columns: 1fr; } .vid-note { display: block; margin: 2px 0 0; } }
 figure.vid { margin: 0; }
 figure.vid video { width: 100%; display: block; border-radius: 10px; background: var(--line); }
 figure.vid figcaption { font-size: 13px; color: var(--muted); margin-top: 6px; line-height: 1.5; }
@@ -306,3 +307,48 @@ figure.vid a:hover video { opacity: .92; }
   object-fit: contain; border-radius: 8px; box-shadow: 0 10px 40px rgba(0,0,0,.4); background: #000;
 }
 .lb-stage img { background: transparent; }
+
+/* ---------- Language toggle ---------- */
+html:not(.lang-ko) .ko { display: none; }
+html.lang-ko .en { display: none; }
+html.lang-ko p.ko, html.lang-ko ul.ko { color: var(--text); font-size: inherit; line-height: inherit; }
+html.lang-ko p.highlight.ko { color: var(--red); }
+.nav li.lang-li { display: flex; align-items: center; }
+.lang-btn {
+  font: inherit; font-size: 13px; font-weight: 600; line-height: 1;
+  color: var(--muted); background: var(--card);
+  border: 1px solid var(--line); border-radius: 999px;
+  padding: 6px 11px; cursor: pointer;
+}
+.lang-btn:hover { color: var(--text); border-color: var(--faint); }
+
+/* ---------- Paper summary pages ---------- */
+.paper-title { font-size: 30px; line-height: 1.3; margin: 8px 0 12px; }
+.paper-authors { margin: 0 0 4px; font-size: 16px; }
+.paper-venue { margin: 0 0 24px; }
+.tldr { background: var(--accent-soft); border-left: 3px solid var(--accent); border-radius: 8px; padding: 14px 18px; margin: 0 0 22px; }
+.tldr strong { color: var(--accent); font-size: 13px; letter-spacing: .04em; }
+.tldr p { margin: 6px 0 0; }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 0 0 26px; }
+.stats div { background: var(--card); border-radius: 10px; padding: 12px 14px; }
+.stats b { display: block; font-size: 20px; color: var(--text); }
+.stats span { display: block; font-size: 12.5px; color: var(--muted); line-height: 1.45; margin-top: 2px; }
+@media (max-width: 640px) { .stats { grid-template-columns: repeat(2, 1fr); } .paper-title { font-size: 24px; } }
+.paper-fig { margin: 8px 0 26px; text-align: center; }
+.paper-fig img { max-width: 100%; border-radius: 10px; background: #fff; cursor: zoom-in; }
+.paper-fig.narrow img { max-width: 70%; }
+.paper-fig figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; line-height: 1.5; }
+.paper ul li { margin-bottom: 6px; }
+.table-wrap { overflow-x: auto; margin: 10px 0 14px; }
+.paper-table { border-collapse: collapse; width: 100%; font-size: 14px; }
+.paper-table th, .paper-table td { border-bottom: 1px solid var(--line); padding: 8px 10px; text-align: left; }
+.paper-table th { font-weight: 600; color: var(--muted); font-size: 13px; }
+.bibtex { background: var(--card); border-radius: 8px; padding: 14px 16px; font-size: 12.5px; overflow-x: auto; line-height: 1.6; }
+a.badge.summary { color: var(--accent); background: var(--accent-soft); }
+a.badge.summary:hover { text-decoration: none; filter: brightness(0.96); }
+
+/* Research questions inside interest cards */
+ul.questions { margin: 10px 0 0; padding-left: 20px; font-size: 14.5px; color: var(--muted); }
+ul.questions li { margin-bottom: 4px; }
+ul.questions li::marker { content: "Q  "; color: var(--accent); font-weight: 700; }
+html.lang-ko ul.questions.ko { color: var(--muted); font-size: 14.5px; }
