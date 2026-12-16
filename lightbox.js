@@ -1,7 +1,7 @@
 /* Simple lightbox: click an image or video to view it large on the same page.
    Close: click outside, × button, or Esc.  Navigate: ← → keys or arrow buttons. */
 (function () {
-  var SEL = '.interest .zoom img, .project .gallery img, figure.vid video, img.banner, .paper-fig img';
+  var SEL = '.interest .zoom img, .project .gallery img, figure.vid video, img.banner, .paper-fig img, .slide-fig img, figure.slide-vid video, a.pslide img';
   var items = [], idx = 0;
 
   var box = document.createElement('div');

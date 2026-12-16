@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Upper-Limb Rehabilitation Robot · Heuisub Hyeon</title>
+  <link rel="stylesheet" href="style.css?v=22">
+<script>try{if(localStorage.getItem("lang")==="ko")document.documentElement.classList.add("lang-ko")}catch(e){}</script>
+</head>
+<body class="wide">
+  <header>
+    <nav class="nav">
+      <a class="brand" href="index.html" data-ko="현희섭">Heuisub Hyeon</a>
+      <ul>
+        <li><a href="index.html" data-ko="홈">Home</a></li>
+        <li class="has-sub">
+          <a href="research.html" data-ko="연구 ▾">Research ▾</a>
+          <ul class="sub">
+            <li><a href="undergraduate.html" data-ko="학부 연구">Undergraduate Research</a></li>
+          </ul>
+        </li>
+        <li><a class="active" href="publication.html" data-ko="논문">Publication</a></li>
+        <li><a href="blog.html" data-ko="블로그">Blog</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="paper">
+    <p class="muted"><a href="publication.html" data-ko="논문">Publication</a> › <span data-ko="상지 재활로봇">Upper-Limb Rehabilitation Robot</span></p>
+    <h1 class="paper-title" data-ko="3자유도 엔드이펙터형 상지 재활로봇">3-DOF End-Effector Upper-Limb Rehabilitation Robot</h1>
+    <p class="en muted paper-venue">Two papers from a 5-year national project (2025–2029): mechanical design → system and control</p><p class="ko muted paper-venue">5년 국가과제(2025–2029)의 논문 2편: 기계 설계 → 시스템 통합과 제어</p>
+    <div class="chips"><a class="chip" href="#icnr2026">ICNR 2026</a><a class="chip" href="#iccas2026">ICCAS 2026</a></div>
+    <p class="en muted ptip">Slides are from my own presentations. Click to enlarge.</p><p class="ko muted ptip">발표 때 쓴 실제 슬라이드입니다. 누르면 크게 볼 수 있어요.</p>
+
+      <section class="pitem" id="icnr2026">
+        <div class="pvenue">ICNR 2026</div>
+        <h2 class="ptitle" data-ko="기계 설계와 시제품">Mechanical design and prototype</h2>
+        <div class="pimgs two"><a class="pslide" href="images/papers/icnr2026-s1.jpg"><img src="images/papers/icnr2026-s1.jpg" alt="Drive module and CAD" loading="lazy"></a><a class="pslide" href="images/papers/icnr2026-s2.jpg"><img src="images/papers/icnr2026-s2.jpg" alt="MuJoCo simulation and fabricated prototype" loading="lazy"></a></div><ul class="pkeys en"><li>3-DOF end-effector arm covering a 1 m³ workspace, all three motors near the base.</li><li>Drive module (Maxon EC-i 52 + harmonic drive) designed so the gear is not overloaded, about 20 Nm.</li><li>I-beam links cut weight by 43% (8.89 kg); FEA 23.4 MPa at 70 N.</li></ul><ul class="pkeys ko"><li>1 m³ 작업공간의 3자유도 엔드이펙터형, 모터 3개 모두 베이스 근처</li><li>구동 모듈(Maxon EC-i 52 + 하모닉 드라이브)은 감속기 과부하가 없게 설계, 약 20 Nm</li><li>I빔 링크로 무게 43% 감소(8.89 kg), 70 N에서 응력 23.4 MPa</li></ul>
+      </section>
+      <section class="pitem" id="iccas2026">
+        <div class="pvenue">ICCAS 2026 · Oral</div>
+        <h2 class="ptitle" data-ko="시스템 통합과 제어 구조">System integration and control architecture</h2>
+        <div class="pimgs two"><a class="pslide" href="images/papers/iccas2026-s1.jpg"><img src="images/papers/iccas2026-s1.jpg" alt="System configuration" loading="lazy"></a><a class="pslide" href="images/papers/iccas2026-s2.jpg"><img src="images/papers/iccas2026-s2.jpg" alt="Control strategy" loading="lazy"></a></div><ul class="pkeys en"><li>Real-time PC (Xenomai) talks to the motor drivers over CAN; closed-form kinematics keep computation light.</li><li>Patient leads, robot follows: admittance → impedance cascade, pushing back only past a tilt limit.</li><li>Joint tracking error 11.2 → 2.9 mm RMS after PID tuning.</li></ul><ul class="pkeys ko"><li>실시간 PC(Xenomai)와 모터 드라이버를 CAN으로 연결, 해석적 기구학으로 계산 부담 최소화</li><li>환자가 이끌고 로봇은 따라감: 어드미턴스 → 임피던스 직렬 구조, 기울기 한계를 넘을 때만 되밀어줌</li><li>관절 추종 오차 11.2 → 2.9 mm RMS (PID 조정 후)</li></ul>
+      </section>
+
+    <h2 data-ko="논문">Papers</h2>
+    <ul class="paper-refs"><li><b>H. Hyeon</b>, H. Woo, "Development of a 3-DOF End-Effector Upper-Limb Rehabilitation Robot within an AI-Driven Multimodal Interactive Platform," <i>ICNR 2026</i>.</li><li><b>H. Hyeon</b>, H. Woo, "System Integration and Control Architecture of a 3-DOF End-Effector Robot for Upper-Limb Rehabilitation," <i>ICCAS 2026</i>.</li></ul>
+  </main>
+
+  <footer><span data-ko="연락처:">Contact:</span> <a href="mailto:gusgmltjqqq@gmail.com">gusgmltjqqq@gmail.com</a></footer>
+  <script src="lightbox.js?v=5"></script>
+  <script src="lang.js?v=1"></script>
+</body>
+</html>
