@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Undergraduate Research · Heuisub Hyeon</title>
-  <link rel="stylesheet" href="style.css?v=15">
+  <link rel="stylesheet" href="style.css?v=16">
 </head>
 <body>
   <header>
@@ -33,7 +33,7 @@
 
     <article class="project">
       <h3>Cable-Driven 2-DOF Ankle Prosthesis</h3>
-      <div class="period">2025.01 – Present</div>
+      <div class="period">2025.01 – 2026.12</div>
       <div class="gallery">
         <img src="images/ankle-1.png" alt="Cable-driven ankle prosthesis" onerror="this.style.display='none'">
         <img src="images/ankle-2.png" alt="Cable-driven ankle prosthesis" onerror="this.style.display='none'">
@@ -47,7 +47,7 @@
 
     <article class="project">
       <h3>3-DOF End-Effector Upper-Limb Rehabilitation Robot</h3>
-      <div class="period">2025.09 – Present</div>
+      <div class="period">2025.09 – 2026.12</div>
       <div class="gallery">
         <img src="images/rehab-1.png" alt="Upper-limb rehabilitation robot" onerror="this.style.display='none'">
       </div>
@@ -84,14 +84,35 @@
     </article>
 
     <article class="project">
-      <h3>LiDAR SLAM and Navigation for a Quadruped Robot</h3>
-      <div class="period">2025.09 – Present</div>
+      <h3>Quadruped Strawberry-Harvesting Robot (Go2 + PiPER)</h3>
+      <div class="period">2025.09 – 2026.12</div>
       <div class="gallery">
-        <img src="images/slam-1.gif" alt="Quadruped robot with LiDAR" onerror="this.style.display='none'">
-        <img src="images/slam-2.gif" alt="SLAM map" onerror="this.style.display='none'">
+        <img src="images/go2-software.png" alt="Software architecture of the Go2 + PiPER strawberry-harvesting robot">
       </div>
-      <p>Built the navigation stack on a Unitree Go2 with a Hesai LiDAR: GLIM SLAM mapping, an OctoMap 3D obstacle map, and Nav2 path planning. Follow-up research showed that the z-axis drift comes from a tilted map frame and proposed a correction based on estimating that tilt.</p>
-      <p class="ko">사족보행 로봇이 LiDAR 기반으로 지도를 만들고 스스로 주행하도록 하는 연구입니다. Unitree Go2와 Hesai LiDAR JT128로 GLIM SLAM 지도 작성, OctoMap 3D 장애물 지도, Nav2 경로 계획을 구성하였습니다. 후속 연구에서 z축 오차가 지도 좌표계의 기울기에서 비롯됨을 밝히고, 기울기 추정 기반 보정 방법을 제안하였습니다.</p>
+      <p>A strawberry-harvesting system that combines a Unitree Go2 quadruped with a PiPER 6-DOF arm. Worked on the Go2 side: a navigation stack with a Hesai JT128 LiDAR (GLIM SLAM, OctoMap 3D obstacle maps, frontier exploration, and Nav2 path planning), YOLO-based strawberry detection with a RealSense D435 that registers ripe strawberries on the map, and stopping next to a selected strawberry so the arm can harvest it. Because the 4 kg arm destabilized the default gait, an RL locomotion policy was trained in simulation with the added payload. Follow-up research showed that the z-axis drift comes from a tilted map frame and proposed a correction based on estimating that tilt.</p>
+      <p class="ko">사족보행 로봇 Unitree Go2에 PiPER 6축 로봇팔을 얹어 딸기를 수확하는 시스템을 개발하는 연구입니다. Go2 쪽을 맡아 Hesai LiDAR JT128 기반 GLIM SLAM, OctoMap 3D 장애물 지도, 프론티어 탐사, Nav2 경로 계획으로 자율주행을 구성하고, RealSense D435와 YOLO로 익은 딸기를 인식해 지도에 등록한 뒤 선택한 딸기 옆에 정차하도록 하였습니다. 약 4 kg의 로봇팔 때문에 기본 보행이 불안정해져, 추가 하중을 반영한 시뮬레이션에서 강화학습 보행 정책을 학습하였습니다. 후속 연구에서 z축 오차가 지도 좌표계의 기울기에서 비롯됨을 밝히고, 기울기 추정 기반 보정 방법을 제안하였습니다.</p>
+      <h4 class="vid-head">Locomotion with the arm mounted <span class="vid-note">default Go2 gait (left) · RL policy trained with the added payload (right)</span></h4>
+      <div class="vid-grid two">
+        <figure class="vid">
+          <a href="videos/go2-default-gait.mp4"><video src="videos/go2-default-gait.mp4" poster="videos/go2-default-gait.jpg" autoplay muted loop playsinline preload="metadata"></video></a>
+          <figcaption>Default gait: unstable under the 4 kg arm</figcaption>
+        </figure>
+        <figure class="vid">
+          <a href="videos/go2-rl-gait.mp4"><video src="videos/go2-rl-gait.mp4" poster="videos/go2-rl-gait.jpg" autoplay muted loop playsinline preload="metadata"></video></a>
+          <figcaption>RL locomotion policy</figcaption>
+        </figure>
+      </div>
+      <h4 class="vid-head">Full demo <span class="vid-note">lab mock-up with model strawberries · sped up</span></h4>
+      <div class="vid-grid two">
+        <figure class="vid">
+          <a href="videos/go2-explore-demo.mp4"><video src="videos/go2-explore-demo.mp4" poster="videos/go2-explore-demo.jpg" autoplay muted loop playsinline preload="metadata"></video></a>
+          <figcaption>Autonomous exploration, strawberry registration, and stopping at a target</figcaption>
+        </figure>
+        <figure class="vid">
+          <a href="videos/go2-harvest-demo.mp4"><video src="videos/go2-harvest-demo.mp4" poster="videos/go2-harvest-demo.jpg" autoplay muted loop playsinline preload="metadata"></video></a>
+          <figcaption>Harvesting with the PiPER arm on the Go2</figcaption>
+        </figure>
+      </div>
       <span class="tag">KSME 2026</span>
     </article>
 

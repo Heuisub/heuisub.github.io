@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Pretendard Variable, Pretendard, -apple-system, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="aN" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+    <marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2771b"/></marker>
+    <marker id="aR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker>
+    <style>
+      .grp{fill:#f7f8fa;stroke:#d1d5db;stroke-width:1.5}
+      .gt{font-size:17px;font-weight:700;fill:#1f5f8b}
+      .gs{font-size:13px;fill:#6b7280}
+      .col{font-size:16px;font-weight:700;fill:#374151;text-anchor:middle}
+      .n{fill:#fff;stroke:#9ca3af;stroke-width:1.5}
+      .nR{fill:#fff;stroke:#b91c1c;stroke-width:1.8}
+      .nO{fill:#fff;stroke:#c2771b;stroke-width:1.8}
+      .nN{fill:#fff;stroke:#334155;stroke-width:1.8}
+      .t{font-size:16px;font-weight:700;fill:#191b1f;text-anchor:middle}
+      .s{font-size:12.5px;fill:#6b7280;text-anchor:middle}
+      .eN{stroke:#334155;stroke-width:2;fill:none;marker-end:url(#aN)}
+      .eO{stroke:#c2771b;stroke-width:2;fill:none;marker-end:url(#aO)}
+      .eR{stroke:#b91c1c;stroke-width:2;fill:none;marker-end:url(#aR)}
+      .lN{font-size:12.5px;font-weight:600;fill:#334155}
+      .lO{font-size:12.5px;font-weight:600;fill:#c2771b}
+      .lR{font-size:12.5px;font-weight:600;fill:#b91c1c}
+      .lg{font-size:13px;fill:#374151}
+    </style>
+  </defs>
+  <rect width="1200" height="640" rx="18" fill="#ffffff"/>
+
+  <!-- column titles -->
+  <text class="col" x="90" y="44">Sensors</text>
+  <text class="col" x="1070" y="44">Actuators</text>
+
+  <!-- groups -->
+  <rect class="grp" x="190" y="58" width="305" height="500" rx="12"/>
+  <text class="gt" x="206" y="84">External Jetson</text><text class="gs" x="483" y="84" text-anchor="end">Orin NX · ROS 2</text>
+  <rect class="grp" x="520" y="58" width="425" height="500" rx="12"/>
+  <text class="gt" x="536" y="84">Onboard Jetson</text><text class="gs" x="933" y="84" text-anchor="end">in Go2 · Docker</text>
+
+  <!-- sensors -->
+  <rect class="n" x="20" y="108" width="140" height="58" rx="8"/><text class="t" x="90" y="133">Hesai JT128</text><text class="s" x="90" y="153">128-ch 3D LiDAR</text>
+  <rect class="n" x="20" y="298" width="140" height="58" rx="8"/><text class="t" x="90" y="323">RealSense D435</text><text class="s" x="90" y="343">RGB-D camera</text>
+
+  <!-- external jetson -->
+  <rect class="nN" x="210" y="104" width="125" height="70" rx="8"/><text class="t" x="272" y="134">GLIM</text><text class="s" x="272" y="154">LiDAR SLAM</text>
+  <rect class="nN" x="355" y="96" width="125" height="46" rx="8"/><text class="t" x="417" y="116">OctoMap</text><text class="s" x="417" y="133">exploration map</text>
+  <rect class="nN" x="355" y="152" width="125" height="46" rx="8"/><text class="t" x="417" y="172">OctoMap</text><text class="s" x="417" y="189">obstacle map</text>
+  <rect class="nR" x="210" y="298" width="145" height="58" rx="8"/><text class="t" x="282" y="323">RealSense</text><text class="s" x="282" y="343">image compression</text>
+  <rect class="nR" x="210" y="462" width="155" height="56" rx="8"/><text class="t" x="287" y="486">Arm target server</text><text class="s" x="287" y="505">HTTP :8091</text>
+
+  <!-- onboard jetson -->
+  <rect class="nO" x="540" y="108" width="125" height="62" rx="8"/><text class="t" x="602" y="133">Mission</text><text class="s" x="602" y="152">explore · go · return</text>
+  <rect class="nO" x="690" y="102" width="120" height="68" rx="8"/><text class="t" x="750" y="131">Nav2</text><text class="s" x="750" y="151">Smac Hybrid · RPP</text>
+  <rect class="nO" x="825" y="108" width="105" height="62" rx="8"/><text class="t" x="877" y="133">explore_lite</text><text class="s" x="877" y="152">frontier search</text>
+  <rect class="nR" x="540" y="292" width="115" height="58" rx="8"/><text class="t" x="597" y="316">YOLO 3D</text><text class="s" x="597" y="335">TensorRT + depth</text>
+  <rect class="nR" x="670" y="292" width="110" height="58" rx="8"/><text class="t" x="725" y="316">Berry tracker</text><text class="s" x="725" y="335">confirm · ID</text>
+  <rect class="nO" x="690" y="392" width="115" height="54" rx="8"/><text class="t" x="747" y="415">Bridge</text><text class="s" x="747" y="433">cmd_vel → UDP</text>
+  <rect class="nO" x="825" y="392" width="105" height="54" rx="8"/><text class="t" x="877" y="415">RL policy</text><text class="s" x="877" y="433">locomotion</text>
+  <rect class="n" x="690" y="478" width="240" height="56" rx="8"/><text class="t" x="810" y="502">Web panel</text><text class="s" x="810" y="521">step-by-step launch · status · :8090</text>
+
+  <!-- actuators -->
+  <rect class="nO" x="970" y="392" width="200" height="54" rx="8"/><text class="t" x="1070" y="415">Go2 motors</text><text class="s" x="1070" y="433">12 joints</text>
+  <rect class="n" x="970" y="470" width="200" height="50" rx="8"/><text class="t" x="1070" y="491">Laptop</text><text class="s" x="1070" y="509">PiPER control</text>
+  <rect class="nR" x="970" y="552" width="200" height="50" rx="8"/><text class="t" x="1070" y="573">PiPER arm</text><text class="s" x="1070" y="591">6-DOF + gripper</text>
+
+  <!-- localization & mapping (navy) -->
+  <path class="eN" d="M160,137 H208"/>
+  <path class="eN" d="M335,124 H353"/>
+  <path class="eN" d="M335,160 H353"/>
+  <path class="eN" d="M480,119 H505 V48 H877 V106"/>
+  <text class="lN" x="640" y="42">/map_explore</text>
+  <path class="eN" d="M480,186 H750 V172"/>
+  <text class="lN" x="535" y="204">/map · /odom · TF</text>
+
+  <!-- navigation & locomotion (orange) -->
+  <path class="eO" d="M665,136 H688"/>
+  <path class="eO" d="M825,136 H812"/>
+  <path class="eO" d="M795,170 V390"/>
+  <text class="lO" x="801" y="250">/cmd_vel</text>
+  <path class="eO" d="M805,419 H823"/>
+  <path class="eO" d="M930,419 H968"/>
+
+  <!-- perception & harvesting (red) -->
+  <path class="eR" d="M160,327 H208"/>
+  <path class="eR" d="M355,321 H538"/>
+  <text class="lR" x="390" y="313">compressed image</text>
+  <path class="eR" d="M655,321 H668"/>
+  <path class="eR" d="M725,292 V236 H602 V172"/>
+  <text class="lR" x="610" y="230">berry goal</text>
+  <path class="eR" d="M725,350 V372 H287 V460"/>
+  <text class="lR" x="300" y="366">berry position (map frame)</text>
+  <path class="eR" d="M365,500 H688"/>
+  <text class="lR" x="380" y="492">berry position in arm frame (mm)</text>
+  <path class="eR" d="M930,500 H968"/>
+  <text class="lR" x="934" y="486">Wi-Fi</text>
+  <path class="eR" d="M1070,520 V550"/>
+  <text class="lR" x="1078" y="540">CAN</text>
+
+  <!-- legend -->
+  <line x1="200" y1="612" x2="236" y2="612" stroke="#334155" stroke-width="2.5"/><text class="lg" x="244" y="617">Localization · mapping</text>
+  <line x1="420" y1="612" x2="456" y2="612" stroke="#c2771b" stroke-width="2.5"/><text class="lg" x="464" y="617">Navigation · locomotion</text>
+  <line x1="650" y1="612" x2="686" y2="612" stroke="#b91c1c" stroke-width="2.5"/><text class="lg" x="694" y="617">Strawberry detection · harvesting</text>
+</svg>
