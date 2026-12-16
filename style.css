@@ -360,9 +360,6 @@ html.lang-ko ul.questions.ko { color: var(--muted); font-size: 14.5px; }
 .interest-grid .interest h3 { font-size: 1.02em; }
 .interest-grid .interest p { font-size: .95em; }
 @media (max-width: 640px) { .interest-grid { grid-template-columns: 1fr; } }
-.interest-grid .interest:last-child:nth-child(odd) { grid-column: 1 / -1; flex-direction: row; gap: 28px; }
-.interest-grid .interest:last-child:nth-child(odd) .zoom { flex: 0 0 46%; }
-@media (max-width: 640px) { .interest-grid .interest:last-child:nth-child(odd) { flex-direction: column; } .interest-grid .interest:last-child:nth-child(odd) .zoom { flex-basis: auto; } }
 
 /* Research: wide two-pane layout — big area left, items right (2026-12) */
 body.wide { --w: 1160px; }
@@ -519,3 +516,10 @@ main.paper .chip:hover { text-decoration: none; border-color: #1d4ed8; color: #1
   .pbody.poster { grid-template-columns: 1fr; }
   .pbody.poster .pimgs { max-width: 360px; }
 }
+
+/* Research: each numbered area framed as one panel (2026-12) */
+.rsec.boxed { background: none; border: 1px solid #d3dae6; border-radius: 16px; padding: 28px 28px 28px 32px; margin-top: 32px; }
+.rsec.boxed + .rsec.boxed { margin-top: 20px; }
+.rsec.boxed .interest { background: #fff; }
+@media (max-width: 900px) { .rsec.boxed { padding: 18px; border-radius: 12px; } }
+@media (prefers-color-scheme: dark) { .rsec.boxed { border-color: #2f3849; } }
