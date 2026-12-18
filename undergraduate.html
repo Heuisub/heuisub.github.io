@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Undergraduate Research · Heuisub Hyeon</title>
-  <link rel="stylesheet" href="assets/css/style.css?v=29">
+  <link rel="stylesheet" href="assets/css/style.css?v=31">
 <script>try{if(localStorage.getItem("lang")==="ko")document.documentElement.classList.add("lang-ko")}catch(e){}</script>
 </head>
 <body class="wide">
@@ -38,7 +38,7 @@
           <h3 data-ko="케이블 기반 2자유도 발목 의족">Cable-Driven 2-DOF Ankle Prosthesis</h3>
           <div class="period">2025.01 – 2026.12</div>
           <p class="en">Designed a 2-DOF ankle prosthesis that moves the motors and battery to the waist and drives the ankle through cables, reducing the mass on the leg to 0.803 kg. The design combines a unidirectional parallel elastic actuator (UPEA) with the cable drive, and its estimated metabolic cost is lower than linkage-based and previous cable-driven designs. A 1-DOF testbed with a load cell is being built to measure cable transmission loss.</p>
-          <p class="ko">모터와 배터리를 허리로 옮기고 케이블로 발목을 구동하는 2자유도 발목 의족을 설계하는 연구입니다. 다리 쪽 질량을 0.803 kg으로 줄였으며, 단방향 병렬 탄성 구동기(UPEA)를 결합하여 기존 링크형·케이블형 의족보다 낮은 대사 비용을 예측하였습니다. 현재 로드셀을 장착한 1자유도 테스트베드를 제작하여 케이블 전달 손실을 측정할 예정입니다.</p>
+          <p class="ko">모터와 배터리를 허리로 옮기고 케이블로 발목을 움직이는 2자유도 발목 의족을 설계했습니다. 다리에 달리는 무게를 0.803 kg까지 줄였고, 단방향 병렬 탄성 구동기(UPEA)를 더해 기존 링크형·케이블형 의족보다 대사 비용이 낮을 것으로 예측했습니다. 다음 단계로 로드셀을 단 1자유도 테스트베드를 만들어 케이블에서 생기는 힘 손실을 측정할 계획입니다.</p>
           <div class="tags"><span class="tag award" data-ko="ICROS 2025 · 학부생 논문상">ICROS 2025 · Undergraduate Paper Award</span> <span class="tag">ICCAS 2025</span> <span class="tag">IFAC World Congress 2026</span></div>
         </div>
         <div class="proj-media">
@@ -56,7 +56,7 @@
           <h3 data-ko="3자유도 엔드이펙터형 상지 재활로봇">3-DOF End-Effector Upper-Limb Rehabilitation Robot</h3>
           <div class="period">2025.09 – 2026.12</div>
           <p class="en">Developed an end-effector rehabilitation robot from mechanical design to system integration: workspace and link design, motor and harmonic-drive selection, lightweight I-beam links, and a compact drive module. Integrated the system on a Xenomai RTOS PC with CAN communication and formulated a cascade admittance-impedance controller with a spatial tilt-angle limit.</p>
-          <p class="ko">뇌졸중 환자의 상지 재활 훈련을 위한 3자유도 엔드이펙터형 재활로봇을 개발하는 연구입니다. 작업 공간과 링크 설계, 모터·하모닉 드라이브 선정, 경량 I-빔 링크와 구동 모듈 설계를 수행하였습니다. 이후 Xenomai RTOS PC와 CAN 통신으로 시스템을 통합하고, 공간 기울기 각도 제한을 포함한 어드미턴스-임피던스 캐스케이드 제어 구조를 설계하였습니다.</p>
+          <p class="ko">뇌졸중 환자의 팔 재활 훈련에 쓰는 3자유도 엔드이펙터형 재활로봇을 개발하고 있습니다. 작업 공간과 링크를 설계하고, 모터와 하모닉 드라이브를 고르고, 가벼운 I빔 링크와 구동 모듈을 설계했습니다. 그다음 Xenomai 실시간 PC와 CAN 통신으로 전체 시스템을 묶고, 팔이 일정 각도 이상 기울지 않게 막는 기능을 넣은 어드미턴스-임피던스 직렬 제어 구조를 설계했습니다.</p>
           <div class="tags"><span class="tag">ICNR 2026</span> <span class="tag">ICCAS 2026</span></div>
         </div>
         <div class="proj-media">
@@ -105,7 +105,7 @@
           <h3 data-ko="사족보행 딸기 수확 로봇 (Go2 + PiPER)">Quadruped Strawberry-Harvesting Robot (Go2 + PiPER)</h3>
           <div class="period">2025.09 – 2026.12</div>
           <p class="en">A strawberry-harvesting system that combines a Unitree Go2 quadruped with a PiPER 6-DOF arm. Worked on the Go2 side: a navigation stack with a Hesai JT128 LiDAR (GLIM SLAM, OctoMap 3D obstacle maps, frontier exploration, and Nav2 path planning), YOLO-based strawberry detection with a RealSense D435 that registers ripe strawberries on the map, and stopping next to a selected strawberry so the arm can harvest it. Because the 4 kg arm destabilized the default gait, an RL locomotion policy was trained in simulation with the added payload. Follow-up research showed that the z-axis drift comes from a tilted map frame and proposed a correction based on estimating that tilt.</p>
-          <p class="ko">사족보행 로봇 Unitree Go2에 PiPER 6축 로봇팔을 얹어 딸기를 수확하는 시스템을 개발하는 연구입니다. Go2 쪽을 맡아 Hesai LiDAR JT128 기반 GLIM SLAM, OctoMap 3D 장애물 지도, 프론티어 탐사, Nav2 경로 계획으로 자율주행을 구성하고, RealSense D435와 YOLO로 익은 딸기를 인식해 지도에 등록한 뒤 선택한 딸기 옆에 정차하도록 하였습니다. 약 4 kg의 로봇팔 때문에 기본 보행이 불안정해져, 추가 하중을 반영한 시뮬레이션에서 강화학습 보행 정책을 학습하였습니다. 후속 연구에서 z축 오차가 지도 좌표계의 기울기에서 비롯됨을 밝히고, 기울기 추정 기반 보정 방법을 제안하였습니다.</p>
+          <p class="ko">사족보행 로봇 Unitree Go2에 PiPER 6축 로봇팔을 얹어 딸기를 따는 시스템을 개발했습니다. 저는 Go2 쪽을 맡았습니다. Hesai JT128 LiDAR 기반 GLIM SLAM, OctoMap 3D 장애물 지도, 프론티어 탐사, Nav2 경로 계획으로 자율주행을 만들고, RealSense D435와 YOLO로 익은 딸기를 찾아 지도에 표시한 뒤 고른 딸기 옆에 멈춰 서게 했습니다. 약 4 kg짜리 로봇팔을 달자 기본 보행이 불안정해져서, 이 무게를 넣은 시뮬레이션에서 강화학습으로 보행 정책을 새로 학습시켰습니다. 이어진 연구에서는 SLAM 지도의 높이(z축) 오차가 지도 좌표계가 기울어져서 생긴다는 것을 밝히고, 기울기를 추정해 바로잡는 방법을 제안했습니다.</p>
           <div class="tags"><span class="tag">KSME 2026</span></div>
         </div>
         <div class="proj-media">
@@ -150,7 +150,7 @@
           <h3 data-ko="PORTY: 항만 자율 순찰 로봇">PORTY: Autonomous Port Security Patrol Robot</h3>
           <div class="period" data-ko="2025.06 – 2025.12 · 4인 팀 프로젝트">2025.06 – 2025.12 · Team project (4 members)</div>
           <p class="en">Handled sensor integration (Arduino, Jetson Orin Nano), drive-unit design, and LiDAR SLAM with Nav2 for an outdoor patrol robot that detects intruders, fire, toxic gas, and road cracks.</p>
-          <p class="ko">항만에서 침입자, 화재, 유독가스, 도로 균열을 감지하는 실외 순찰 로봇을 개발하는 4인 팀 프로젝트입니다. 센서 통합(Arduino, Jetson Orin Nano), 구동부 설계, LiDAR SLAM과 Nav2 자율주행을 담당하였습니다.</p>
+          <p class="ko">항만을 돌아다니며 침입자, 화재, 유독가스, 도로 균열을 찾아내는 실외 순찰 로봇을 만든 4인 팀 프로젝트입니다. 저는 센서 연결(Arduino, Jetson Orin Nano), 구동부 설계, LiDAR SLAM과 Nav2 자율주행을 맡았습니다.</p>
           <div class="tags"><span class="tag award" data-ko="장려상 (한국능률협회장상)">Encouragement Award (KMA Chairman's Award)</span> <span class="tag" data-ko="스마트해운물류 × ICT 멘토링">Smart Maritime Logistics × ICT Mentoring</span> <span class="tag">ACK 2025</span></div>
         </div>
         <div class="proj-media">
